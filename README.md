@@ -1,16 +1,16 @@
-# qa-automation-blueprint
+# ui-automation-blueprint
 
 > Production-grade **Playwright + TypeScript** E2E testing template.
 > Fork it, drop in your app's URL, ship reliable browser tests on day one.
 
-[![E2E Tests](https://github.com/surya098-pixel/qa-automation-blueprint/actions/workflows/e2e.yml/badge.svg)](https://github.com/surya098-pixel/qa-automation-blueprint/actions/workflows/e2e.yml)
-[![Lint](https://github.com/surya098-pixel/qa-automation-blueprint/actions/workflows/lint.yml/badge.svg)](https://github.com/surya098-pixel/qa-automation-blueprint/actions/workflows/lint.yml)
-[![Live Report](https://img.shields.io/badge/live-Playwright%20report-2EAD33?logo=github)](https://surya098-pixel.github.io/qa-automation-blueprint/)
+[![E2E Tests](https://github.com/surya098-pixel/ui-automation-blueprint/actions/workflows/e2e.yml/badge.svg)](https://github.com/surya098-pixel/ui-automation-blueprint/actions/workflows/e2e.yml)
+[![Lint](https://github.com/surya098-pixel/ui-automation-blueprint/actions/workflows/lint.yml/badge.svg)](https://github.com/surya098-pixel/ui-automation-blueprint/actions/workflows/lint.yml)
+[![Live Report](https://img.shields.io/badge/live-Playwright%20report-2EAD33?logo=github)](https://surya098-pixel.github.io/ui-automation-blueprint/)
 [![Playwright](https://img.shields.io/badge/tested_with-Playwright-2EAD33?logo=playwright)](https://playwright.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-👉 **[View a live sample report](https://surya098-pixel.github.io/qa-automation-blueprint/)** — auto-published from CI on every push to `main`.
+👉 **[View a live sample report](https://surya098-pixel.github.io/ui-automation-blueprint/)** — auto-published from CI on every push to `main`.
 
 ---
 
@@ -40,8 +40,8 @@ Most Playwright starters give you `npx playwright init` and stop. This one is wh
 ## Quick start
 
 ```bash
-git clone https://github.com/surya098-pixel/qa-automation-blueprint.git
-cd qa-automation-blueprint
+git clone https://github.com/surya098-pixel/ui-automation-blueprint.git
+cd ui-automation-blueprint
 npm ci
 npx playwright install --with-deps
 cp .env.example .env
@@ -139,7 +139,7 @@ Three companion templates + a tool that cover the QA automation stack end-to-end
 
 | | Repo | Stack | For |
 |---|---|---|---|
-| 🎭 | **qa-automation-blueprint** *(you are here)* | Playwright + TypeScript | UI end-to-end tests |
+| 🎭 | **ui-automation-blueprint** *(you are here)* | Playwright + TypeScript | UI end-to-end tests |
 | 🥒 | [api-automation-blueprint](https://github.com/surya098-pixel/api-automation-blueprint) | RestAssured + Cucumber + Java | API contract & regression |
 | 🚀 | [load-testing-blueprint](https://github.com/surya098-pixel/load-testing-blueprint) | Gatling + Java | Load, stress & spike |
 | 🎯 | [flaky-test-detector](https://github.com/surya098-pixel/flaky-test-detector) | Node CLI + GitHub Action | Finding flaky tests |
@@ -154,7 +154,7 @@ Third-party dependencies (Playwright, TypeScript, ESLint, Allure, etc.) are decl
 
 ---
 
-<sub>💡 If this template saved you time, [give it a star](../../stargazers) — it helps others find it. Track growth on [star-history](https://star-history.com/#surya098-pixel/qa-automation-blueprint&Date).</sub>
+<sub>💡 If this template saved you time, [give it a star](../../stargazers) — it helps others find it. Track growth on [star-history](https://star-history.com/#surya098-pixel/ui-automation-blueprint&Date).</sub>
 
 ---
 

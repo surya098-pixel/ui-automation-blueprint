@@ -1,5 +1,5 @@
 {
-  "name": "qa-automation-blueprint",
+  "name": "ui-automation-blueprint",
   "version": "0.1.0",
   "description": "Production-grade Playwright + TypeScript E2E testing template with CI, POM, fixtures, and Allure reporting.",
   "private": true,

@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in improving **qa-automation-blueprint**! Issues, discussions, and pull requests are all welcome.
+Thanks for your interest in improving **ui-automation-blueprint**! Issues, discussions, and pull requests are all welcome.
 
 ## Ways to help
 
@@ -13,8 +13,8 @@ Thanks for your interest in improving **qa-automation-blueprint**! Issues, discu
 ## Local development
 
 ```bash
-git clone https://github.com/surya098-pixel/qa-automation-blueprint.git
-cd qa-automation-blueprint
+git clone https://github.com/surya098-pixel/ui-automation-blueprint.git
+cd ui-automation-blueprint
 npm ci
 npx playwright install --with-deps
 cp .env.example .env

@@ -19,7 +19,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 - Pinned `typescript` to `~5.6.x` to prevent transitive resolution to a version incompatible with `typescript-eslint@8`
 - A11y + visual sample targets moved to `example.com` (clean baseline) — retargetable to any app
 
-[0.2.0]: https://github.com/surya098-pixel/qa-automation-blueprint/releases/tag/v0.2.0
+[0.2.0]: https://github.com/surya098-pixel/ui-automation-blueprint/releases/tag/v0.2.0
 
 ## [0.1.0] - 2026-08-05
 
@@ -41,5 +41,5 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 - Path aliases (`@pages/*`, `@fixtures/*`)
 - NOTICE file with Apache 2.0 / MIT attributions
 
-[Unreleased]: https://github.com/surya098-pixel/qa-automation-blueprint/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/surya098-pixel/qa-automation-blueprint/releases/tag/v0.1.0
+[Unreleased]: https://github.com/surya098-pixel/ui-automation-blueprint/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/surya098-pixel/ui-automation-blueprint/releases/tag/v0.1.0
