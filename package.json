@@ -37,16 +37,16 @@
   "author": "Surya Reddy",
   "license": "MIT",
   "devDependencies": {
-    "@axe-core/playwright": "^4.10.0",
-    "@playwright/test": "^1.48.0",
-    "@types/node": "^22.0.0",
-    "allure-playwright": "^3.0.0",
-    "dotenv": "^16.4.5",
-    "eslint": "^9.0.0",
-    "eslint-plugin-playwright": "^2.0.0",
-    "prettier": "^3.3.0",
+    "@axe-core/playwright": "^4.13.0",
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^26.6.1",
+    "allure-playwright": "^3.12.2",
+    "dotenv": "^18.0.0",
+    "eslint": "^10.10.0",
+    "eslint-plugin-playwright": "^2.12.0",
+    "prettier": "^3.9.8",
     "typescript": "~5.6.0",
-    "typescript-eslint": "^8.0.0"
+    "typescript-eslint": "^8.70.0"
   },
   "overrides": {
     "typescript": "~5.6.0"
